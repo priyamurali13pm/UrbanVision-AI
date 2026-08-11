@@ -1,0 +1,6 @@
+Incident_ID,Date,Time,Incident_Type,Location,Latitude,Longitude,Severity,Count,Status,Description
+INC0001,06-08-2026,20:45,Pothole,Anna Salai,13.0604,80.2496,High,8,Open,Deep potholes near signal
+INC0002,06-08-2026,20:50,Accident,OMR,12.9121,80.2279,Critical,1,Open,Two-car collision
+INC0003,11-08-2026,09:15,Streetlight,T Nagar,13.0418,80.2337,Medium,3,Open,Multiple streetlights require inspection.
+INC0004,11-08-2026,09:30,Traffic,Guindy,13.0105,80.2209,High,6,Open,Heavy traffic congestion detected.
+INC0005,11-08-2026,09:45,AQI,Adyar,13.0067,80.2573,High,1,Open,Poor air quality requires monitoring.

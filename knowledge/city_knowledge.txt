@@ -1,0 +1,39 @@
+UrbanVision AI
+
+UrbanVision AI is an AI-powered Smart City Analytics Platform.
+
+The system helps city administrators monitor infrastructure,
+traffic conditions, accidents, public safety and environmental
+quality using Artificial Intelligence.
+
+Modules
+
+1. Accident Detection
+- Detects road accidents using YOLOv8.
+
+2. Pothole Detection
+- Detects potholes and road cracks.
+
+3. Streetlight Detection
+- Detects streetlights from road images.
+
+4. Crowd Detection
+- Estimates crowd density using person detection.
+
+5. Traffic Monitoring
+- Counts vehicles and estimates traffic congestion.
+
+6. AQI Forecast
+- Predicts future Air Quality Index using an LSTM model.
+
+7. Complaint Analysis
+- Analyses citizen complaints using NLP.
+
+8. AI Assistant
+- Answers questions about UrbanVision AI.
+
+9. AI Report Generator
+- Generates smart city reports.
+
+10. Smart Map
+- Visualizes city incidents and monitoring results.

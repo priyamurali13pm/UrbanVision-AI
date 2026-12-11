@@ -392,6 +392,44 @@ The following improvements can extend UrbanVision AI toward a more production-re
 
 ---
 
+## 📸 Screenshots
+
+### 🏠 Home
+
+The Home page provides an executive overview of the UrbanVision AI platform and its major capabilities.
+
+![UrbanVision AI Home page](screenshots/home.png.png)
+
+### 📊 Dashboard
+
+The Dashboard provides a consolidated view of incident statistics, severity levels, and recent incident activity.
+
+![UrbanVision AI Dashboard](screenshots/dashboard.png.png)
+
+### 🗺️ Smart City Incident Map
+
+The interactive map displays saved incidents geographically with incident-specific markers and marker clustering.
+
+![UrbanVision AI Incident Map](screenshots/map.png.png)
+
+### 🚨 AI Detection: Accident
+
+The detection modules allow users to upload images and review AI-generated detection results.
+
+![UrbanVision AI Accident Detection](screenshots/accident.png.png)
+
+### 🚗 AI Detection: Traffic
+
+![UrbanVision AI Traffic Detection](screenshots/traffic.png.png)
+
+### 📄 AI Report
+
+The AI Report module generates a structured summary of incidents, severity information, recent activity, and recommendations.
+
+![UrbanVision AI Report](screenshots/report.png.png)
+
+---
+
 ## 👩‍💻 Author
 
 **Priyadarshini**
